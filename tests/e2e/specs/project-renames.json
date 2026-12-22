@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "project-renames",
+    "kind": "interactive",
+    "goal": "Glasshouse no longer mentions WTC3 and the Toronto pavilion is titled The Truce",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the home page",
+      "Open the Glasshouse project",
+      "Open the home page",
+      "Open The Truce project"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectNoText": "WTC3"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Glasshouse"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "The Truce"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "WTC3"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Glasshouse"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Emily Lawrason"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "The Truce"
+      }
+    ]
+  }
+}

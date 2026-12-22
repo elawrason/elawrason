@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "gallery-title-entry",
+    "kind": "interactive",
+    "goal": "Clicking a project title opens that project's page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the gallery",
+      "Click the Bronx Bank Health Centre project title"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Bronx Bank Health Centre"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "View project"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Bronx Bank Health Centre"
+      }
+    ]
+  }
+}

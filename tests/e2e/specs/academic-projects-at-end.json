@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "academic-projects-at-end",
+    "kind": "interactive",
+    "goal": "Academic projects appear toward the end of the curated gallery order",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Bronx Bank Health Centre"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Climate Core"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Staten Island"
+      },
+      {
+        "afterStep": 0,
+        "assert": "The academic projects (Bronx Bank Health Centre, Staten Island, Climate Core) appear after the non-academic projects in the gallery order"
+      }
+    ]
+  }
+}

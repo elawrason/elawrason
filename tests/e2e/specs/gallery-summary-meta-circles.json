@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "gallery-summary-meta-circles",
+    "kind": "interactive",
+    "goal": "The gallery shows each project summary bottom-left with the location, completed, date and type line, and scrolling a project into view turns its circle orangey-red",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Scroll down to the Telfar Showroom project",
+      "Scroll down to the Glasshouse project"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Emily Lawrason"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Telfar Showroom"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "New York, NY · Completed · 2024 · Interiors"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Glasshouse"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "New York, NY · Proposal · 2024 · Signage"
+      },
+      {
+        "afterStep": 1,
+        "assert": "The circle for the project currently scrolled into view is the bright orangey-red while the other circles are darker beige, with no mouse hover involved"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "typography-and-labels",
+    "kind": "interactive",
+    "goal": "No underlines, one font family, no project-type label at the top left and no numbering",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the home page",
+      "Open the Climate Core project"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Emily Lawrason"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "01 /"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Climate Core"
+      },
+      {
+        "afterStep": 1,
+        "assert": "No visible text is underlined, all text uses the same font family as the body text, no project-type label sits at the top left of the project page, and no numbering appears"
+      }
+    ]
+  }
+}

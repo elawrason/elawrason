@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "gallery-title-and-selected-work",
+    "kind": "interactive",
+    "goal": "The home page shows Emily Lawrason as the site title and selected work wording, with no old name",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the home page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectNoText": "Blueprint & Brawl"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Portfolio"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Emily Lawrason"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Selected work"
+      }
+    ]
+  }
+}

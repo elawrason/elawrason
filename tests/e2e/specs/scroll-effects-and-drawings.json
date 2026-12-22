@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "scroll-effects-and-drawings",
+    "kind": "interactive",
+    "goal": "Scrolling activates overlays and effects, and drawings are revealed one at a time on a project page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the home page",
+      "Scroll down the home page",
+      "Open the Climate Core project",
+      "Scroll down the project page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Emily Lawrason"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Climate Core"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Climate Core"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Climate Core"
+      },
+      {
+        "afterStep": 3,
+        "assert": "Scrolling reveals content with overlay and staggered effects, and drawings appear one at a time as the page scrolls rather than all at once"
+      }
+    ]
+  }
+}

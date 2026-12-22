@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "climate-core-project",
+    "kind": "interactive",
+    "goal": "Climate Core replaces the jiu jitsu gym and its detail page describes modular flood-proof housing in the Rockaways",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the home page",
+      "Open the Climate Core project"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectNoText": "Jiu Jitsu"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Climate Core"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Climate Core"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Rockaways"
+      }
+    ]
+  }
+}

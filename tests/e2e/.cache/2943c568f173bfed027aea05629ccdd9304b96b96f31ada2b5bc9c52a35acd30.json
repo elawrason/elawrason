@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T19:13:21.984Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"View project: The Truce\" (1 of 2)",
+        "target": {
+          "role": "link",
+          "name": "View project: The Truce",
+          "position": {
+            "index": 0,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "project-renames.e2e.ts::project-renames",
+      "targetId": "web",
+      "instructionDigest": "951791af8f517c37595c8b0e319a229d541ffb9b2b704f660dca6183676c82fc",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened The Truce project from the home page; the project page at /projects/the-truce shows the \"The Truce\" heading, description, location Toronto, ON, status 2027 proposal, category Pavilion, plus Photos and Drawings sections.",
+    "startPath": "/",
+    "endPath": "/projects/the-truce",
+    "endAnchors": [
+      {
+        "role": "link",
+        "name": "Back to all projects"
+      },
+      {
+        "text": "Location"
+      },
+      {
+        "text": "Toronto, ON"
+      },
+      {
+        "text": "Year / Status"
+      },
+      {
+        "text": "2027 proposal"
+      },
+      {
+        "text": "Category"
+      },
+      {
+        "role": "heading",
+        "name": "The project"
+      },
+      {
+        "text": "A playful proposal for Toronto's Winterstations 2027 competition. The pavilion reframes the frozen beach as a snowball-fight arena, with sculpted snow walls, sheltered throwing positions and a central field for winter play. The design is deliberately light and temporary, built from snow and simple …"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Emily Lawrason"
+      },
+      {
+        "text": "— Selected work · 2019—2026"
+      },
+      {
+        "role": "link",
+        "name": "View project: Telfar Showroom"
+      },
+      {
+        "role": "link",
+        "name": "View project: NYC Co-op Renovation"
+      },
+      {
+        "role": "link",
+        "name": "View project: Glasshouse"
+      },
+      {
+        "role": "link",
+        "name": "View project: The Truce"
+      },
+      {
+        "role": "link",
+        "name": "View project: Bronx Bank Health Centre"
+      },
+      {
+        "role": "link",
+        "name": "View project: Staten Island Waterfront Spa"
+      }
+    ],
+    "endWaitMs": 10713,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

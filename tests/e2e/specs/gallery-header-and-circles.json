@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "gallery-header-and-circles",
+    "kind": "interactive",
+    "goal": "The gallery shows the selected work line above a sticky Emily Lawrason header and text-free circles that still open a project",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": [
+      "Scroll down the gallery to the last project",
+      "Open the NYC co-op renovation project from its circle in the left rail"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "selected work 2019-2026"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Emily Lawrason"
+      },
+      {
+        "afterStep": 0,
+        "expectCount": {
+          "role": "link",
+          "name": "View project: NYC Co-op Renovation",
+          "count": 1
+        }
+      },
+      {
+        "afterStep": 0,
+        "expectCount": {
+          "role": "link",
+          "name": "View project: Lara's Shelves",
+          "count": 1
+        }
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Emily Lawrason"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "selected work 2019-2026"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "NYC Co-op Renovation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T19:12:38.254Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Back to all projects\" (1 of 2)",
+        "target": {
+          "role": "link",
+          "name": "Back to all projects",
+          "position": {
+            "index": 0,
+            "of": 2
+          }
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap link \"View project: Lara's Shelves\" (2 of 2)",
+        "target": {
+          "role": "link",
+          "name": "View project: Lara's Shelves",
+          "position": {
+            "index": 1,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "gallery-order-and-links.e2e.ts::gallery-order-and-links",
+      "targetId": "web",
+      "instructionDigest": "d78534a1f86cae748848f6780acb788c52dd76f0dec81c10e0a9091ae783d8e1",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened the Lara's Shelves project from the home page; the project page at /projects/laras-shelves shows the heading \"Lara's Shelves\", details (New York, NY · Completed · Interiors), The project text, 4 photos and 2 drawings.",
+    "startPath": "/projects/bronx-bank-health-centre",
+    "endPath": "/projects/laras-shelves",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Lara's Shelves"
+      },
+      {
+        "text": "Custom design and build of wood shoe, book and kitchen storage with a classic curved look inspired by Georgia O'Keeffe."
+      },
+      {
+        "text": "New York, NY"
+      },
+      {
+        "text": "Completed"
+      },
+      {
+        "text": "Interiors"
+      },
+      {
+        "text": "Shoe storage"
+      },
+      {
+        "text": "A custom design-and-build commission for wood shoe, book and kitchen storage. The shelving takes a classic curved profile, its soft arcs inspired by the forms of Georgia O'Keeffe, and is made in solid timber to be lived with and worn in. Each run is tailored to its room, combining open display for …"
+      },
+      {
+        "text": "Book shelving"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Bronx Bank Health Centre"
+      },
+      {
+        "text": "An academic proposal adapting a Bronx art-deco bank into a community health centre, adding full-scale health programming behind the historic banking hall."
+      },
+      {
+        "text": "The Bronx, NY"
+      },
+      {
+        "text": "Academic proposal"
+      },
+      {
+        "text": "Adaptive reuse"
+      },
+      {
+        "text": "Banking hall"
+      },
+      {
+        "text": "This academic proposal reimagines a Bronx art-deco bank as a neighbourhood health centre. The grand banking hall is retained as a shared waiting and reception space, while new clinical and fitness programming is inserted into the surrounding structure. The scheme studies how a civic banking interio…"
+      },
+      {
+        "text": "Fitness floor"
+      }
+    ],
+    "endWaitMs": 10696,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

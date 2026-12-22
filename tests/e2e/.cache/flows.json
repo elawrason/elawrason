@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "flows": {
+    "academic-projects-at-end": {
+      "flowId": "academic-projects-at-end",
+      "specDigest": "1132e5dec8a1967c1b111b5ab2c635816662a5db416a6c1dd6c20a7e9e91c370",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T18:43:25.129Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "ranAfter": [
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work"
+      ],
+      "ranWith": [
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work"
+      ],
+      "passedTree": "3841a2a0e3cf90929f0e7b1d784ca0535692a31c",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "climate-core-project": {
+      "flowId": "climate-core-project",
+      "specDigest": "af2a293e55e29f16d10ce692be5e7127846c91a1f6b22cd05632dd110b78d253",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T19:15:19.751Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "575a3c315c16f6b2eddca07af66e593c67ab7819c52037139f55d96bf6f7ad15.json"
+      ],
+      "ranAfter": [
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work"
+      ],
+      "ranWith": [
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work"
+      ],
+      "passedTree": "3841a2a0e3cf90929f0e7b1d784ca0535692a31c",
+      "visitedPaths": [
+        "/",
+        "/projects/climate-core"
+      ],
+      "readOnly": true
+    },
+    "gallery-header-and-circles": {
+      "flowId": "gallery-header-and-circles",
+      "specDigest": "6ecfcd6edaf6be77896c5baaae0a7b2e3de4baebf4d086fa893653b5ec64093c",
+      "status": "record-failed",
+      "recordedAt": "2026-12-22T19:54:35.723Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": []
+    },
+    "gallery-no-arrows-image-entry": {
+      "flowId": "gallery-no-arrows-image-entry",
+      "specDigest": "45d5fcd97894fe94e86626fce5a67b7a62e45b75b357a7dc396b2b6bfbdd6d4f",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T19:20:42.639Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "34c6743c5ff6d9fdadce757a3bf2b4a760c698c794868bd28b38c7361abc8860.json"
+      ],
+      "noChangeSteps": [
+        0
+      ],
+      "ranAfter": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "project-renames",
+        "scroll-effects-and-drawings",
+        "typography-and-labels"
+      ],
+      "ranWith": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "project-renames",
+        "scroll-effects-and-drawings",
+        "typography-and-labels"
+      ],
+      "passedTree": "3841a2a0e3cf90929f0e7b1d784ca0535692a31c",
+      "visitedPaths": [
+        "/",
+        "/projects/telfar-showroom"
+      ],
+      "readOnly": true
+    },
+    "gallery-order-and-links": {
+      "flowId": "gallery-order-and-links",
+      "specDigest": "b0607fc522e9db0a108118c0b75968d81228149363e753f8939a2d4f28ce05b4",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T19:15:19.750Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "2466e551d606e572c26bc2b6cdf786546e8861b73057d4de479f4df52ca98ddf.json",
+        "0fe9d0f0da46c196d8ddbbd7d7f565d043ed3c9c0f2fc7e10f0202f0d02fa412.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "3841a2a0e3cf90929f0e7b1d784ca0535692a31c",
+      "visitedPaths": [
+        "/",
+        "/projects/bronx-bank-health-centre",
+        "/projects/laras-shelves"
+      ],
+      "readOnly": true
+    },
+    "gallery-summary-meta-circles": {
+      "flowId": "gallery-summary-meta-circles",
+      "specDigest": "0c655464a1d335f24ff7fd157f4b7e083054d84b919af42d339c73f28d9824fc",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T19:33:13.113Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "noChangeSteps": [
+        0,
+        1
+      ],
+      "ranAfter": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-no-arrows-image-entry",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "gallery-title-entry",
+        "project-renames",
+        "scroll-effects-and-drawings",
+        "typography-and-labels"
+      ],
+      "ranWith": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-no-arrows-image-entry",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "gallery-title-entry",
+        "project-renames",
+        "scroll-effects-and-drawings",
+        "typography-and-labels"
+      ],
+      "passedTree": "3841a2a0e3cf90929f0e7b1d784ca0535692a31c",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "gallery-title-and-selected-work": {
+      "flowId": "gallery-title-and-selected-work",
+      "specDigest": "0b3ca3a02e4c3f1332a0a45b47f256493bf6bfca27c80710226835941d6b715f",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T18:42:40.535Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "ranAfter": [
+        "gallery-order-and-links"
+      ],
+      "ranWith": [
+        "gallery-order-and-links"
+      ],
+      "passedTree": "3841a2a0e3cf90929f0e7b1d784ca0535692a31c",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "gallery-title-entry": {
+      "flowId": "gallery-title-entry",
+      "specDigest": "5ec65f1485fa9033f7bd26450c803fc4a58e6199ad662e05ab605bbf7454afdb",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T19:20:42.639Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "309bfe80fa06826ccef68b79df98b0ef450d28bf5f5fc66dd131107a03cb0984.json"
+      ],
+      "noChangeSteps": [
+        0
+      ],
+      "ranAfter": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-no-arrows-image-entry",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "project-renames",
+        "scroll-effects-and-drawings",
+        "typography-and-labels"
+      ],
+      "ranWith": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-no-arrows-image-entry",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "project-renames",
+        "scroll-effects-and-drawings",
+        "typography-and-labels"
+      ],
+      "passedTree": "3841a2a0e3cf90929f0e7b1d784ca0535692a31c",
+      "visitedPaths": [
+        "/",
+        "/projects/bronx-bank-health-centre"
+      ],
+      "readOnly": true
+    },
+    "project-page-photos-body-back": {
+      "flowId": "project-page-photos-body-back",
+      "specDigest": "e7be8f5542abbcdfd4d469fbd1a687519f835d4ff5fccdb16434ac4aa1f63ed1",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T19:51:43.373Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "62e6428996dfa86c7c43d2520e5503c2ae308ac6982e097dad02f3d2383bd65b.json",
+        "390c1b5d7bbd9af3f24d1bb25a9574f9fcd7a3a8f33a5071e59ad931fffeec3f.json"
+      ],
+      "noChangeSteps": [
+        0,
+        2
+      ],
+      "ranAfter": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-no-arrows-image-entry",
+        "gallery-order-and-links",
+        "gallery-summary-meta-circles",
+        "gallery-title-and-selected-work",
+        "gallery-title-entry",
+        "project-renames",
+        "scroll-effects-and-drawings",
+        "typography-and-labels"
+      ],
+      "ranWith": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-no-arrows-image-entry",
+        "gallery-order-and-links",
+        "gallery-summary-meta-circles",
+        "gallery-title-and-selected-work",
+        "gallery-title-entry",
+        "project-renames",
+        "scroll-effects-and-drawings",
+        "typography-and-labels"
+      ],
+      "passedTree": "b0d66722f30bb5949d0c4fed4d8a9ed5f224034c",
+      "visitedPaths": [
+        "/",
+        "/projects/telfar-showroom"
+      ],
+      "readOnly": true
+    },
+    "project-renames": {
+      "flowId": "project-renames",
+      "specDigest": "8b643091b68738a0374db34054be91077b5b29a2f9873b24070ad31f753fd7e1",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T19:51:43.364Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "b89e856d4e7b8fdf9011da946e6dffdf18b5bfd9e55a897b8abdbcbb32de1b99.json",
+        "16962b2be66d549bc7dfd9ff1d0b8e197a19c53e0d98197a565dabd18c1c040e.json",
+        "2943c568f173bfed027aea05629ccdd9304b96b96f31ada2b5bc9c52a35acd30.json"
+      ],
+      "ranAfter": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work"
+      ],
+      "ranWith": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work"
+      ],
+      "passedTree": "b0d66722f30bb5949d0c4fed4d8a9ed5f224034c",
+      "visitedPaths": [
+        "/",
+        "/projects/glasshouse",
+        "/projects/the-truce"
+      ],
+      "readOnly": true
+    },
+    "scroll-effects-and-drawings": {
+      "flowId": "scroll-effects-and-drawings",
+      "specDigest": "773808566cb89403c088a6fb501a5573cd329a6945776d82b6b3cedaa2c5a19e",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T19:15:19.767Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "4c53e1efb45d3ba1ea86338fd6e74dd569decce41fa5cf9b9a9ab52dde6a7227.json"
+      ],
+      "noChangeSteps": [
+        1,
+        3
+      ],
+      "ranAfter": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "project-renames"
+      ],
+      "ranWith": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "project-renames"
+      ],
+      "passedTree": "3841a2a0e3cf90929f0e7b1d784ca0535692a31c",
+      "visitedPaths": [
+        "/",
+        "/projects/climate-core"
+      ],
+      "readOnly": true
+    },
+    "typography-and-labels": {
+      "flowId": "typography-and-labels",
+      "specDigest": "f42175827aab7431d5093c32be2fbb26d1f7cf5ae4c791eccedd6cb56d08ab9d",
+      "status": "recorded",
+      "recordedAt": "2026-12-22T19:15:19.768Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "56e19ff32b6072e33bc7a526d6013a40481eee3dd4d8cf1c5d5eaddf46283154.json"
+      ],
+      "ranAfter": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "project-renames",
+        "scroll-effects-and-drawings"
+      ],
+      "ranWith": [
+        "academic-projects-at-end",
+        "climate-core-project",
+        "gallery-order-and-links",
+        "gallery-title-and-selected-work",
+        "project-renames",
+        "scroll-effects-and-drawings"
+      ],
+      "passedTree": "3841a2a0e3cf90929f0e7b1d784ca0535692a31c",
+      "visitedPaths": [
+        "/",
+        "/projects/climate-core"
+      ],
+      "readOnly": true
+    }
+  }
+}

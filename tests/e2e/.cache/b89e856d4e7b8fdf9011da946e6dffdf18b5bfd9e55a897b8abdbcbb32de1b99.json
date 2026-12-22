@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T19:13:21.980Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"View project: Glasshouse\" (2 of 2)",
+        "target": {
+          "role": "link",
+          "name": "View project: Glasshouse",
+          "position": {
+            "index": 1,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "project-renames.e2e.ts::project-renames",
+      "targetId": "web",
+      "instructionDigest": "7d7143d2979a831f73ef4cce20eb93e49501781220fb071cde4113a999d43656",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened the Glasshouse project from the home page; the project page at /projects/glasshouse shows the \"Glasshouse\" heading, description, location New York, NY, status Proposal, category Signage, plus Photos and Drawings sections.",
+    "startPath": "/",
+    "endPath": "/projects/glasshouse",
+    "endAnchors": [
+      {
+        "role": "link",
+        "name": "Back to all projects"
+      },
+      {
+        "text": "Location"
+      },
+      {
+        "text": "New York, NY"
+      },
+      {
+        "text": "Year / Status"
+      },
+      {
+        "text": "Proposal"
+      },
+      {
+        "text": "Category"
+      },
+      {
+        "role": "heading",
+        "name": "The project"
+      },
+      {
+        "text": "A signage and wayfinding proposal for the event company operating at Glasshouse, a busy events venue in New York. The system guides guests through the venue with a clear hierarchy of arrival, direction and room identification, tuned to the building's glassy, high-traffic interior. The proposal bala…"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Emily Lawrason"
+      },
+      {
+        "text": "— Selected work · 2019—2026"
+      },
+      {
+        "role": "link",
+        "name": "View project: Telfar Showroom"
+      },
+      {
+        "role": "link",
+        "name": "View project: NYC Co-op Renovation"
+      },
+      {
+        "role": "link",
+        "name": "View project: Glasshouse"
+      },
+      {
+        "role": "link",
+        "name": "View project: The Truce"
+      },
+      {
+        "role": "link",
+        "name": "View project: Bronx Bank Health Centre"
+      },
+      {
+        "role": "link",
+        "name": "View project: Staten Island Waterfront Spa"
+      }
+    ],
+    "endWaitMs": 10740,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "gallery-no-arrows-image-entry",
+    "kind": "interactive",
+    "goal": "The gallery shows no view project arrows and clicking a project image opens its project page",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the gallery",
+      "Click the Telfar Showroom project image"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Telfar Showroom"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "View project"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Telfar Showroom"
+      }
+    ]
+  }
+}

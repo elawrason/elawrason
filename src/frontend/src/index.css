@@ -1,0 +1,487 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    /* Single typeface site-wide: display, body and mono all resolve to the
+       body family. Type scale, weights, tracking and casing still vary. */
+    --font-display: "General Sans", sans-serif;
+    --font-body: "General Sans", sans-serif;
+    --font-mono: "General Sans", sans-serif;
+    --radius: 0.125rem;
+
+    --background: 0.972 0.006 85; /* warm off-white paper */
+    --foreground: 0.22 0.012 60; /* soft near-black ink (lightened) */
+    --card: 0.988 0.004 85;
+    --card-foreground: 0.22 0.012 60;
+    --popover: 0.988 0.004 85;
+    --popover-foreground: 0.22 0.012 60;
+
+    --primary: 0.63 0.216 32; /* vivid vermilion-orange #FF4A1C */
+    --primary-foreground: 0.99 0.005 32;
+
+    --secondary: 0.945 0.008 85;
+    --secondary-foreground: 0.32 0.012 60;
+    --muted: 0.955 0.006 85;
+    --muted-foreground: 0.5 0.012 65;
+
+    --accent: 0.63 0.216 32;
+    --accent-foreground: 0.99 0.005 32;
+
+    --destructive: 0.55 0.22 27;
+    --destructive-foreground: 0.99 0.005 27;
+
+    /* Neutral (non-green) semantic status colour — not used as an accent. */
+    --success: 0.55 0.02 60;
+    --success-foreground: 0.99 0 0;
+    --warning: 0.72 0.15 80;
+    --warning-foreground: 0.2 0.05 80;
+
+    --border: 0.9 0.008 80;
+    --input: 0.9 0.008 80;
+    --ring: 0.63 0.216 32;
+
+    --chart-1: 0.63 0.216 32;
+    --chart-2: 0.55 0.1 200;
+    --chart-3: 0.45 0.06 250;
+    --chart-4: 0.72 0.14 70;
+    --chart-5: 0.5 0.05 40;
+
+    --sidebar: 0.972 0.006 85;
+    --sidebar-foreground: 0.22 0.012 60;
+    --sidebar-primary: 0.63 0.216 32;
+    --sidebar-primary-foreground: 0.99 0.005 32;
+    --sidebar-accent: 0.955 0.006 85;
+    --sidebar-accent-foreground: 0.32 0.012 60;
+    --sidebar-border: 0.9 0.008 80;
+    --sidebar-ring: 0.63 0.216 32;
+
+    /* Extended minimal-editorial tokens */
+    --accent-deep: 0.55 0.205 30; /* accessible vermilion for accent text on paper */
+    --ink: 0.22 0.012 60;
+    --paper: 0.972 0.006 85;
+
+    /* Actual rendered height of the sticky site header (py-4 + 2xl wordmark).
+       The gallery name band sticks directly beneath it. */
+    --site-header-h: 4.5rem;
+
+    /* Rendered height of the gallery's sticky name band (two stacked lines +
+       vertical padding). The circle rail sticks just below it. */
+    --gallery-name-band-h: 7.5rem;
+
+    /* Gallery circle index — three project-scale diameters + gap.
+       Largest project drawn largest; all circles share one vertical axis. */
+    --circle-sm: 1.75rem; /* 28px — small project */
+    --circle-md: 2.75rem; /* 44px — medium project */
+    --circle-lg: 4rem; /* 64px — large project */
+    --circle-xl: 4.75rem; /* 76px — the single largest project */
+    --circle-gap: 1.75rem; /* 28px breathing room between circles */
+
+    /* Scroll-driven circle states. Default = muted darker beige that reads as a
+       quiet, tactile mark on paper; active = the existing vermilion. The active
+       circle is driven by which project panel is in view, never by hover. */
+    --circle-idle: 0.8 0.045 70; /* muted darker beige on warm paper */
+    --circle-active: var(--primary); /* vermilion 0.63 0.216 32 */
+
+    /* Corner ear-tag back control — a small folded tag tucked into the page
+       corner. Sits on paper, hairline border, ink label. */
+    --tag-bg: 0.955 0.006 85;
+    --tag-border: 0.88 0.009 80;
+    --tag-size: 2rem; /* 32px square-ish tag face */
+  }
+
+  .dark {
+    --background: 0.17 0.01 60; /* ink mode */
+    --foreground: 0.93 0.006 85;
+    --card: 0.21 0.012 60;
+    --card-foreground: 0.93 0.006 85;
+    --popover: 0.23 0.012 60;
+    --popover-foreground: 0.93 0.006 85;
+
+    --primary: 0.68 0.2 33;
+    --primary-foreground: 0.17 0.02 33;
+
+    --secondary: 0.25 0.012 60;
+    --secondary-foreground: 0.85 0.006 85;
+    --muted: 0.25 0.012 60;
+    --muted-foreground: 0.64 0.008 75;
+
+    --accent: 0.68 0.2 33;
+    --accent-foreground: 0.17 0.02 33;
+
+    --destructive: 0.65 0.19 27;
+    --destructive-foreground: 0.17 0.012 27;
+
+    --success: 0.7 0.02 60;
+    --success-foreground: 0.17 0 0;
+    --warning: 0.8 0.15 80;
+    --warning-foreground: 0.17 0.03 80;
+
+    --border: 0.3 0.012 60;
+    --input: 0.3 0.012 60;
+    --ring: 0.68 0.2 33;
+
+    --chart-1: 0.68 0.2 33;
+    --chart-2: 0.7 0.12 200;
+    --chart-3: 0.65 0.09 250;
+    --chart-4: 0.78 0.14 70;
+    --chart-5: 0.7 0.14 30;
+
+    --sidebar: 0.19 0.01 60;
+    --sidebar-foreground: 0.93 0.006 85;
+    --sidebar-primary: 0.68 0.2 33;
+    --sidebar-primary-foreground: 0.17 0.02 33;
+    --sidebar-accent: 0.25 0.012 60;
+    --sidebar-accent-foreground: 0.85 0.006 85;
+    --sidebar-border: 0.3 0.012 60;
+    --sidebar-ring: 0.68 0.2 33;
+
+    --accent-deep: 0.72 0.19 33;
+    --ink: 0.17 0.01 60;
+    --paper: 0.93 0.006 85;
+
+    /* Dark mode: beige idle circles lighten to stay legible on ink. */
+    --circle-idle: 0.52 0.03 70;
+    --tag-bg: 0.25 0.012 60;
+    --tag-border: 0.36 0.012 60;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  /* No text on the site is underlined — links and active states are
+     distinguished by colour, weight and opacity instead. */
+  a,
+  a:hover,
+  a:focus,
+  a:active {
+    text-decoration: none;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Deliberate placeholder treatment: fine blueprint drafting grid.
+     Softer than before — lighter rules, wider spacing — to stay minimal.
+     Used for every image slot until real photos/drawings are supplied. */
+  .placeholder-grid {
+    background-color: oklch(var(--muted) / 0.6);
+    background-image: linear-gradient(
+        oklch(var(--border) / 0.55) 1px,
+        transparent 1px
+      ),
+      linear-gradient(90deg, oklch(var(--border) / 0.55) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .placeholder-diag {
+    background-color: oklch(var(--muted) / 0.6);
+    background-image: repeating-linear-gradient(
+      45deg,
+      oklch(var(--border) / 0.5) 0,
+      oklch(var(--border) / 0.5) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Gallery sticky name band — the gallery's own header. The global site
+     header is not rendered on the gallery route, so the band sticks to the very
+     top of the viewport with a solid paper background so scrolling project
+     content never shows through. z-index sits above the project cards and the
+     circle rail. */
+  .gallery-name-band {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background-color: oklch(var(--background));
+  }
+
+  /* Persistent name treatment — no underline. The name reads as the anchor of
+     the sticky band through weight and a soft vermilion glow, not a rule. */
+  .name-emphasis,
+  .name-underline {
+    font-weight: 500;
+    color: oklch(var(--foreground));
+    text-shadow: 0 0 0.6em oklch(var(--primary) / 0.18);
+  }
+
+  /* Recurring signature motif: a small solid vermilion dot. */
+  .accent-dot::before {
+    content: "";
+    display: inline-block;
+    width: 0.5em;
+    height: 0.5em;
+    border-radius: 9999px;
+    background-color: oklch(var(--primary));
+    margin-right: 0.5em;
+    vertical-align: middle;
+  }
+
+  /* Full-bleed flow panel: tall image panel that reads as continuous motion. */
+  .flow-panel {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 92vh;
+  }
+
+  /* Scroll-linked overlay: a soft paper wash that lifts off an image as it
+     enters the viewport, so scrolling visibly "develops" each frame. */
+  .scroll-veil {
+    position: relative;
+  }
+  .scroll-veil::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      to top,
+      oklch(var(--background) / 0.55) 0%,
+      oklch(var(--background) / 0) 45%
+    );
+  }
+
+  /* Gallery circle index — a vertical column of vermilion circles, one per
+     project in curated order, each sized by its project scale and all centred
+     on a shared vertical axis. Sits beside the scrolling project flow. */
+  .circle-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* shared vertical axis */
+    gap: var(--circle-gap);
+  }
+
+  /* Each circle is a link; the dot is the visual, the hit target is padded.
+     State is scroll-driven: idle = muted beige, active = vermilion. */
+  .circle-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    line-height: 0;
+    color: oklch(var(--circle-idle));
+    transition-property: transform, box-shadow, background-color, color;
+    transition-duration: 0.4s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .circle-dot {
+    display: block;
+    border-radius: 9999px;
+    background-color: currentColor;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s
+      cubic-bezier(0.4, 0, 0.2, 1), background-color 0.4s
+      cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .circle-link[data-size="sm"] .circle-dot {
+    width: var(--circle-sm);
+    height: var(--circle-sm);
+  }
+  .circle-link[data-size="md"] .circle-dot {
+    width: var(--circle-md);
+    height: var(--circle-md);
+  }
+  .circle-link[data-size="lg"] .circle-dot {
+    width: var(--circle-lg);
+    height: var(--circle-lg);
+  }
+  .circle-link[data-size="xl"] .circle-dot {
+    width: var(--circle-xl);
+    height: var(--circle-xl);
+  }
+
+  /* Active state: the project currently scrolled into view turns vermilion and
+     gains a soft same-colour halo — no mouse hover required. */
+  .circle-link[data-active="true"] {
+    color: oklch(var(--circle-active));
+  }
+  .circle-link[data-active="true"] .circle-dot {
+    box-shadow: 0 0 0 3px oklch(var(--background)), 0 0 0 5px
+      oklch(var(--circle-active) / 0.45);
+  }
+
+  /* Only focus-visible still gives a pointer affordance; hover does nothing. */
+  .circle-link:focus-visible {
+    outline: 2px solid oklch(var(--ring));
+    outline-offset: 4px;
+    border-radius: 9999px;
+  }
+
+  /* Narrow screens: the rail becomes a horizontal, scrollable strip above the
+     flow. */
+  @media (max-width: 767px) {
+    .circle-rail {
+      flex-direction: row;
+      justify-content: flex-start;
+      overflow-x: auto;
+      padding-block: 0.5rem;
+      gap: 1.25rem;
+      -webkit-overflow-scrolling: touch;
+    }
+  }
+
+  /* Gallery summary block — sits at the panel's bottom, its left edge aligned
+     with the circle rail's left edge (the same 8rem grid column). The category
+     is the final segment of the meta line, not a separate left rail. */
+  .gallery-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: flex-start;
+  }
+
+  /* Meta line — location · completed · date · type. Separator dots are small,
+     muted and optically centred; the category label sits adjacent to the line. */
+  .meta-line {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem;
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.5;
+    color: oklch(var(--muted-foreground));
+  }
+  .meta-line .meta-sep {
+    color: oklch(var(--muted-foreground) / 0.55);
+    font-size: 0.875rem;
+  }
+  .meta-line .meta-category {
+    color: oklch(var(--foreground));
+  }
+
+  /* Corner ear-tag back control — a small folded tag tucked into the top-left
+     page corner. Quiet, hairline, ink label; lifts slightly on hover. */
+  .ear-tag {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 0.85rem 0.5rem 0.75rem;
+    background-color: oklch(var(--tag-bg));
+    border: 1px solid oklch(var(--tag-border));
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: oklch(var(--muted-foreground));
+    transition-property: color, background-color, border-color, box-shadow,
+      transform;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  /* The folded corner: a small triangle notched out of the tag's top edge so it
+     reads as a physical ear tag rather than a button. */
+  .ear-tag::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    right: -0.5rem;
+    width: 0.5rem;
+    height: calc(100% + 2px);
+    background-color: oklch(var(--tag-bg));
+    border: 1px solid oklch(var(--tag-border));
+    border-left: none;
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+  }
+  .ear-tag:hover,
+  .ear-tag:focus-visible {
+    color: oklch(var(--foreground));
+    border-color: oklch(var(--foreground) / 0.35);
+    box-shadow: 0 1px 2px 0 oklch(0.2 0.01 60 / 0.06);
+    transform: translateY(-1px);
+  }
+  .ear-tag:focus-visible {
+    outline: 2px solid oklch(var(--ring));
+    outline-offset: 3px;
+  }
+
+  /* Project body copy — slightly smaller than the old text-xl md:text-2xl,
+     left-hugging with a comfortable measure, centred as a block on the page. */
+  .project-body {
+    font-size: 1.0625rem; /* 17px, was 20px (text-xl) */
+    line-height: 1.7;
+    max-width: 34rem;
+    text-align: left;
+  }
+  @media (min-width: 768px) {
+    .project-body {
+      font-size: 1.25rem; /* 20px, was 24px (text-2xl) */
+    }
+  }
+
+  /* Full-width photo flow — photos laid out exactly like the drawings: one at
+     a time, full page width, revealed on scroll. */
+  .photo-flow {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem; /* 32px between panels */
+  }
+  @media (min-width: 768px) {
+    .photo-flow {
+      gap: 3.5rem; /* 56px between panels */
+    }
+  }
+  .photo-flow-panel {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 80vh;
+  }
+  .photo-flow-frame {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+  }
+  .photo-flow-caption {
+    margin-top: 0.75rem;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: oklch(var(--muted-foreground));
+  }
+
+  /* Reduced-motion safety: kill parallax/reveal transforms, keep layout intact. */
+  @media (prefers-reduced-motion: reduce) {
+    .flow-panel,
+    .gallery-name-band {
+      scroll-behavior: auto;
+    }
+    .circle-dot,
+    .circle-link,
+    .ear-tag {
+      transition: none;
+    }
+    .flow-parallax,
+    .flow-reveal,
+    .photo-flow-panel {
+      transform: none !important;
+      opacity: 1 !important;
+    }
+    .scroll-veil::after {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "flows": {
+    "academic-projects-at-end": {
+      "plan": [
+        "9e6ab3b2d7a5b70d",
+        "ce1288342b763bc0"
+      ],
+      "last": "passed"
+    },
+    "climate-core-project": {
+      "plan": [
+        "3805b906c28dda0e",
+        "dd612e53534e2798"
+      ],
+      "last": "passed"
+    },
+    "gallery-header-and-circles": {
+      "plan": [
+        "29dc93b6a9bba813",
+        "2fd177ffcdf899e5",
+        "34aba7d0992fed34",
+        "4035445623ef90fb",
+        "604de61298e08cdb",
+        "630f05b29a6093e3",
+        "90c6a8063aef9bb3",
+        "a524f9b1a38b8ef7",
+        "fda3d1d64792ef92"
+      ],
+      "last": "failed"
+    },
+    "gallery-no-arrows-image-entry": {
+      "plan": [
+        "1aa833f8f704f20f",
+        "b610c303ec0148f9",
+        "f7d664a50ebb7e34",
+        "ff1c09eb9934f19a"
+      ],
+      "last": "passed"
+    },
+    "gallery-order-and-links": {
+      "plan": [
+        "1cd6b8df61319451",
+        "c8118e2de85065d5",
+        "e71e6c8750af2b9f"
+      ],
+      "last": "passed"
+    },
+    "gallery-summary-meta-circles": {
+      "plan": [
+        "069ec0465b816d6e",
+        "32a036716e5c94eb",
+        "8f14ba8efbc10193",
+        "c5b5aa3dbd1fce4e",
+        "e549e27649b44f03",
+        "e948e227c3851b3e"
+      ],
+      "last": "passed"
+    },
+    "gallery-title-and-selected-work": {
+      "plan": [
+        "03c5106495a69532",
+        "3e14a996f508836e",
+        "56f674086c7c913c"
+      ],
+      "last": "passed"
+    },
+    "gallery-title-entry": {
+      "plan": [
+        "be735a5a3d0220bc",
+        "ff1c09eb9934f19a"
+      ],
+      "last": "passed"
+    },
+    "project-page-photos-body-back": {
+      "plan": [
+        "0953bc1e001f7fc9",
+        "1087ee3c9fe767fb",
+        "5cda8d173525e051",
+        "5d8b650f62e10621",
+        "920af57d709e1e9a",
+        "c6b415d5b85e6e22"
+      ],
+      "last": "passed"
+    },
+    "project-renames": {
+      "plan": [
+        "1beb38ac3d4d539b",
+        "42f503c815ddc456"
+      ],
+      "last": "passed"
+    },
+    "scroll-effects-and-drawings": {
+      "plan": [
+        "0cd65f3d432ccb55",
+        "65657c99fda4f0fb",
+        "7706dca3bc347e81",
+        "cc3961e29881c35b"
+      ],
+      "last": "passed"
+    },
+    "typography-and-labels": {
+      "plan": [
+        "06c99312e7daeae4",
+        "0ce808ce10070f1f",
+        "5c322b9d88012e9b",
+        "65fdd632979d7d2d",
+        "81165ca3c9aa122d",
+        "b9fbff8c11328eba",
+        "dba63cc01e87feb2"
+      ],
+      "last": "passed"
+    }
+  },
+  "order": [
+    "gallery-order-and-links",
+    "gallery-title-and-selected-work",
+    "climate-core-project",
+    "academic-projects-at-end",
+    "project-renames",
+    "scroll-effects-and-drawings",
+    "typography-and-labels",
+    "gallery-no-arrows-image-entry",
+    "gallery-title-entry",
+    "gallery-summary-meta-circles",
+    "project-page-photos-body-back",
+    "gallery-header-and-circles"
+  ]
+}

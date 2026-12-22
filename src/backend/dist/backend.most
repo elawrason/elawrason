@@ -1,0 +1,97 @@
+// Version: 4.0.0
+type AccessControlState__204832294 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__256279894>
+  };
+type Data__788600287<K, V> =
+  {var count : Nat__402453670; kvs : [var ?(K, V)]};
+type ImageSlot__355918261 = {assetUrl : ?Text; caption : ?Text; name : Text};
+type ImageSlot__838101583 = {assetUrl : ?Text; caption : ?Text; name : Text};
+type ImageSlot__963546510 = {assetUrl : ?Text; caption : ?Text; name : Text};
+type Internal__490304972<K, V> =
+  {children : [var ?Node__431649168<K, V>]; data : Data__788600287<K, V>};
+type Leaf__980843946<K, V> = {data : Data__788600287<K, V>};
+type Map__708614415<K, V> = Map__971250969<K, V>;
+type Map__89396485<K, V> =
+  {var root : Node__431649168<K, V>; var size : Nat__402453670};
+type Map__971250969<K, V> = Map__89396485<K, V>;
+type Nat__402453670 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__38764065 =
+  {
+    accessControlState : AccessControlState__204832294;
+    projects : Map__708614415<Text, Project__740345358>
+  };
+type NewActor__810617156 =
+  {
+    accessControlState : AccessControlState__204832294;
+    projects : Map__708614415<Text, Project__564426920>
+  };
+type Node__431649168<K, V> =
+  {#internal : Internal__490304972<K, V>; #leaf : Leaf__980843946<K, V>};
+type OldActor__170512277 = {};
+type OldActor__596083101 =
+  {
+    accessControlState : AccessControlState__204832294;
+    projects : Map__708614415<Text, Project__564426920>
+  };
+type Project__564426920 =
+  {
+    cardImage : ImageSlot__963546510;
+    category : Text;
+    drawings : [ImageSlot__963546510];
+    fullDescription : Text;
+    id : Text;
+    location : Text;
+    photos : [ImageSlot__963546510];
+    shortDescription : Text;
+    slug : Text;
+    title : Text;
+    yearOrStatus : Text
+  };
+type Project__614212307 =
+  {
+    cardImage : ImageSlot__355918261;
+    category : Text;
+    drawings : [ImageSlot__355918261];
+    fullDescription : Text;
+    id : Text;
+    location : Text;
+    photos : [ImageSlot__355918261];
+    shortDescription : Text;
+    slug : Text;
+    title : Text;
+    yearOrStatus : Text
+  };
+type Project__740345358 =
+  {
+    cardImage : ImageSlot__838101583;
+    category : Text;
+    drawings : [ImageSlot__838101583];
+    fullDescription : Text;
+    id : Text;
+    location : Text;
+    photos : [ImageSlot__838101583];
+    shortDescription : Text;
+    slug : Text;
+    title : Text;
+    yearOrStatus : Text
+  };
+type UserRole__256279894 = {#admin; #guest; #user};
+{
+  "20261221_000000" : OldActor__170512277 -> NewActor__38764065;
+  "20261222_000000" : (old : OldActor__596083101) -> NewActor__810617156
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__708614415<Principal, UserRole__256279894>
+    };
+  stable projects :
+    {
+      var root : Node__431649168<Text, Project__614212307>;
+      var size : Nat__402453670
+    }
+};

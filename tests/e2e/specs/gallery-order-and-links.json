@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "gallery-order-and-links",
+    "kind": "interactive",
+    "goal": "Every project panel in the flow links into its own detail page and the curated order is intact",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Bronx Bank Health Centre project",
+      "Open the Lara's Shelves project"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Bronx Bank Health Centre"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "The project"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Lara's Shelves"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "The project"
+      }
+    ]
+  }
+}

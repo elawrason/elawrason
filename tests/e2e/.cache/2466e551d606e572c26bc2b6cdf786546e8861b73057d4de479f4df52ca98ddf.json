@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T19:12:38.252Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"View project: Bronx Bank Health Centre\" (2 of 2)",
+        "target": {
+          "role": "link",
+          "name": "View project: Bronx Bank Health Centre",
+          "position": {
+            "index": 1,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "gallery-order-and-links.e2e.ts::gallery-order-and-links",
+      "targetId": "web",
+      "instructionDigest": "a11f2ea4b36e76effa6eb1986f7905f8b51bc516e7d12345d743000680de9302",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the Bronx Bank Health Centre project card; the project page opened at /projects/bronx-bank-health-centre showing the heading, details (The Bronx, NY · Academic proposal · Adaptive reuse), photos and drawings.",
+    "startPath": "/",
+    "endPath": "/projects/bronx-bank-health-centre",
+    "endAnchors": [
+      {
+        "role": "link",
+        "name": "Back to all projects"
+      },
+      {
+        "text": "Location"
+      },
+      {
+        "text": "The Bronx, NY"
+      },
+      {
+        "text": "Year / Status"
+      },
+      {
+        "text": "Academic proposal"
+      },
+      {
+        "text": "Category"
+      },
+      {
+        "role": "heading",
+        "name": "The project"
+      },
+      {
+        "text": "This academic proposal reimagines a Bronx art-deco bank as a neighbourhood health centre. The grand banking hall is retained as a shared waiting and reception space, while new clinical and fitness programming is inserted into the surrounding structure. The scheme studies how a civic banking interio…"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Emily Lawrason"
+      },
+      {
+        "text": "— Selected work · 2019—2026"
+      },
+      {
+        "role": "link",
+        "name": "View project: Telfar Showroom"
+      },
+      {
+        "role": "link",
+        "name": "View project: NYC Co-op Renovation"
+      },
+      {
+        "role": "link",
+        "name": "View project: Glasshouse"
+      },
+      {
+        "role": "link",
+        "name": "View project: The Truce"
+      },
+      {
+        "role": "link",
+        "name": "View project: Bronx Bank Health Centre"
+      },
+      {
+        "role": "link",
+        "name": "View project: Staten Island Waterfront Spa"
+      }
+    ],
+    "endWaitMs": 10750,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-22T19:13:58.904Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"View project: Climate Core\" (1 of 2)",
+        "target": {
+          "role": "link",
+          "name": "View project: Climate Core",
+          "position": {
+            "index": 0,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "typography-and-labels.e2e.ts::typography-and-labels",
+      "targetId": "web",
+      "instructionDigest": "7c2c482084b3559cef50580fbd12ea628618f1efeecdfc53ac9540f0574a262a",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the \"View project: Climate Core\" link; the app navigated to /projects/climate-core showing the Climate Core heading, description, Location (Rockaways, Queens, NY), Year/Status, Category, and Photos/Drawings sections.",
+    "startPath": "/",
+    "endPath": "/projects/climate-core",
+    "endAnchors": [
+      {
+        "role": "link",
+        "name": "Back to all projects"
+      },
+      {
+        "text": "Location"
+      },
+      {
+        "text": "Rockaways, Queens, NY"
+      },
+      {
+        "text": "Year / Status"
+      },
+      {
+        "text": "Academic proposal"
+      },
+      {
+        "text": "Category"
+      },
+      {
+        "role": "heading",
+        "name": "The project"
+      },
+      {
+        "text": "An academic research project proposing modular, flood-proof housing for the Rockaways, a low-lying Queens peninsula exposed to storm surge. The scheme pairs a raised, resilient ground plane with prefabricated housing modules that can be assembled quickly and adapted over time. Living spaces sit abo…"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Emily Lawrason"
+      },
+      {
+        "text": "— Selected work · 2019—2026"
+      },
+      {
+        "role": "link",
+        "name": "View project: Telfar Showroom"
+      },
+      {
+        "role": "link",
+        "name": "View project: NYC Co-op Renovation"
+      },
+      {
+        "role": "link",
+        "name": "View project: Glasshouse"
+      },
+      {
+        "role": "link",
+        "name": "View project: The Truce"
+      },
+      {
+        "role": "link",
+        "name": "View project: Bronx Bank Health Centre"
+      },
+      {
+        "role": "link",
+        "name": "View project: Staten Island Waterfront Spa"
+      }
+    ],
+    "endWaitMs": 10792,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

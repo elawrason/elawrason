@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "project-page-photos-body-back",
+    "kind": "interactive",
+    "goal": "A project page shows photos one at a time at full width, smaller left-hugging description text, and an ear-tag back control that returns to the gallery",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Scroll down to the Telfar Showroom project",
+      "Open the Telfar Showroom project",
+      "Scroll down to the Photos section",
+      "Press the All projects back control"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Telfar Showroom"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "The project"
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "← Back to all projects"
+      },
+      {
+        "afterStep": 1,
+        "expectRole": {
+          "role": "link",
+          "name": "Back to all projects"
+        }
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Photos"
+      },
+      {
+        "afterStep": 2,
+        "assert": "Each photo occupies the full width of the page one at a time, matching the Drawings section layout"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Selected work"
+      }
+    ]
+  }
+}
